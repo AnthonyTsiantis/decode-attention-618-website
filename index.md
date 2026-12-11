@@ -11,4 +11,4 @@ CUDA kernels for decode attention over the KV cache, evaluated with TinyLlama on
 | [Project proposal (PDF)](proposal.pdf) | Submitted Nov 10, 2026 |
 | [Milestone report (PDF)](milestone_report.pdf) | Submitted Nov 23, 2026 |
 | [Final report (PDF)](report.pdf) | Submitted Dec 10, 2026 |
-| Poster | Poster session Dec 11, 2026 |
+| [Poster (PDF)](Poster.pdf) | Poster session Dec 11, 2026 |
